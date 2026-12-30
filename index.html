@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bứt Phá 11</title>
+<meta name="description" content="Ôn luyện học kì 2 lớp 11: 8 môn, kiến thức, bài luyện, bộ đề thi">
+<meta name="theme-color" content="#0f4c46">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bứt Phá 11">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/images/icon-180.png">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com">
+<script src="assets/js/boot.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/config.js"></script>
+<script defer src="assets/js/api.js"></script>
+<script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<main id="dangnhap" class="dn">
+  <form id="fDN" class="dn-the" autocomplete="on">
+    <img src="assets/images/logo.svg" width="88" height="88" alt="">
+    <h1>Bứt Phá 11</h1>
+    <p class="mo">Ôn thi học kì 2 lớp 11 · 8 môn</p>
+    <label for="tk">Tài khoản</label>
+    <input id="tk" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+    <label for="mk">Mật khẩu</label>
+    <div class="mk"><input id="mk" name="password" type="password" autocomplete="current-password" required><button type="button" id="mat" aria-label="Hiện mật khẩu">Hiện</button></div>
+    <p id="loiDN" class="loi" role="alert"></p>
+    <button class="nut chinh to" id="nutDN">Đăng nhập</button>
+    <button type="button" class="nut phu to" id="nutDK">Đăng ký tài khoản</button>
+    <button type="button" class="nut phu to" id="nutThu" hidden>Dùng thử trên máy này</button>
+  </form>
+  <form id="fDK" class="dn-the" autocomplete="on" hidden>
+    <h1>Đăng ký</h1>
+    <p class="mo">Gửi xong, chờ quản trị duyệt là vào học được.</p>
+    <label for="kten">Họ và tên</label>
+    <input id="kten" name="name" autocomplete="name" maxlength="60" required>
+    <label for="klop">Lớp</label>
+    <input id="klop" name="lop" maxlength="20" placeholder="Ví dụ: 11A" autocomplete="off" required>
+    <label for="ktk">Tên đăng nhập</label>
+    <input id="ktk" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" placeholder="Chữ không dấu, ví dụ: minhanh11" required>
+    <label for="kmk">Mật khẩu (từ 8 kí tự)</label>
+    <input id="kmk" name="password" type="password" autocomplete="new-password" minlength="8" required>
+    <label class="tich"><input type="checkbox" id="hkmk"> Hiện mật khẩu</label>
+    <p id="loiDK" class="loi" role="alert"></p>
+    <button class="nut chinh to" id="nutGui">Gửi đăng ký</button>
+    <button type="button" class="nut phu to" id="nutVe">Quay lại đăng nhập</button>
+  </form>
+</main>
+<div id="app" hidden></div>
+<div id="tam" aria-live="polite"></div>
+<noscript>Ứng dụng cần bật JavaScript để chạy.</noscript>
+</body>
+</html>
